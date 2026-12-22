@@ -103,12 +103,10 @@ def res7():
 def res8():
     root.geometry("250x150")
 
-# vital shit, do not delete this or i will delete you
 root = tk.Tk()
 root.title("NoteWriter " + nwversion)
 root.geometry("1000x600")
 
-# end of vital shit
 text_area = tk.Text(root, font=(actualfont, "16"), bg="#191919", fg="white",)
 text_area.pack(expand=True, fill=tk.BOTH)
 
@@ -122,7 +120,7 @@ other_menu = tk.Menu(menu_bar, tearoff=0, bg="black", fg="white")
 other_menu.add_command(label="About", command=aboutbox)
 other_menu.add_separator()
 other_menu.add_command(label="Exit", command=root.quit)
-# oh yeah add more fonts for 1.1 future me
+
 font_menu = tk.Menu(menu_bar, tearoff=0, bg="black", fg="white")
 font_menu.add_command(label="Default (Bahnschrift)", command=bahnfont)
 font_menu.add_command(label="Arial", command=arialfont)
@@ -156,4 +154,3 @@ menu_bar.add_cascade(label="Resolution", menu=res_menu)
 menu_bar.add_cascade(label="Other", menu=other_menu)
 
 root.mainloop()
-# you can also edit notewriter in notewriter because i don't fucking know
